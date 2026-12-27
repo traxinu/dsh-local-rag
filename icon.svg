@@ -1,0 +1,8 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Local knowledge base">
+  <path d="M7.5 7.5C7.5 5.98122 8.73122 4.75 10.25 4.75H21.75L27.25 10.25V28.5C27.25 30.0188 26.0188 31.25 24.5 31.25H10.25C8.73122 31.25 7.5 30.0188 7.5 28.5V7.5Z" stroke="#658EFF" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M21.75 4.75V10.25H27.25" stroke="#658EFF" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M12 15.5H20.5" stroke="#658EFF" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M12 20H17" stroke="#658EFF" stroke-width="2.1" stroke-linecap="round"/>
+  <circle cx="23" cy="23.5" r="4.75" fill="#1B2230" stroke="#41D6A3" stroke-width="2.1"/>
+  <path d="M26.5 27L30 30.5" stroke="#41D6A3" stroke-width="2.1" stroke-linecap="round"/>
+</svg>

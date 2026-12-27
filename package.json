@@ -1,0 +1,50 @@
+{
+  "name": "@traxinu/dsh-local-rag",
+  "version": "1.6.0",
+  "type": "module",
+  "description": "Local knowledge base for DSH: indexes Markdown, text, PDF, DOCX, XLSX, and PPTX files into a local SQLite index and exposes search, read, and reindex tools.",
+  "license": "MIT",
+  "author": "traxinu",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "knowledge-base",
+    "rag",
+    "local-search"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/traxinu/dsh-local-rag.git"
+  },
+  "homepage": "https://github.com/traxinu/dsh-local-rag#readme",
+  "bugs": {
+    "url": "https://github.com/traxinu/dsh-local-rag/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/rag.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

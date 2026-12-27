@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "本地知识库",
+    "description": "用 kb_search 检索本地文件夹中的文档。文档和 SQLite 索引都保存在本机；向量由你配置的 OpenAI 兼容云端 embedding 接口生成。支持 Markdown、文本、PDF、DOCX、XLSX、PPTX，以及可选视觉模型识别 PNG/JPG/WebP、图片型幻灯片和扫描 PDF。提供混合/关键词/语义检索、kb_read 和 kb_reindex。"
+  }
+}

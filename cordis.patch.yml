@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-local-rag
+      name: '@traxinu/dsh-local-rag'
+      config:
+        docsDir: ~/.dsh/knowledge

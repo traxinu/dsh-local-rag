@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local knowledge base",
+    "description": "Search documents from a local folder with kb_search. Documents and the SQLite index stay on this machine; embeddings are requested from the OpenAI-compatible cloud endpoint you configure. Supports Markdown, text, PDF, DOCX, XLSX and PPTX, plus optional vision OCR for PNG/JPG/WebP, image-only slides, and scanned PDFs. Provides hybrid/keyword/semantic search, kb_read, and kb_reindex."
+  }
+}
